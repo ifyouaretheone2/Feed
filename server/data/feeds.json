@@ -1,0 +1,25 @@
+{
+  "feeds": [
+    {
+      "id": "F001",
+      "name": "乳猪配合饲料",
+      "type": "配合料",
+      "stockKg": 1200,
+      "safetyStockKg": 300,
+      "unitPrice": 3.5,
+      "supplier": "华牧供应",
+      "updatedAt": "2026-04-24T07:41:16.288Z"
+    },
+    {
+      "id": "F002",
+      "name": "蛋鸡预混料",
+      "type": "预混料",
+      "stockKg": 680,
+      "safetyStockKg": 200,
+      "unitPrice": 6.2,
+      "supplier": "丰源饲料",
+      "updatedAt": "2026-04-24T07:41:16.288Z"
+    }
+  ],
+  "logs": []
+}
