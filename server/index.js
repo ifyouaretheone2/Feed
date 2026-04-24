@@ -281,7 +281,13 @@ app.post("/api/orders", async (req, res) => {
     if (!feed) {
       return res.status(400).json({ message: `未找到饲料: ${item.feedId}` });
     }
-    if (type === "out" && feed.stockKg < item.quantity) {
+
+    const quantity = normalizeNumber(item.quantity);
+    if (quantity <= 0) {
+      return res.status(400).json({ message: `明细数量必须大于 0` });
+    }
+
+    if (type === "out" && feed.stockKg < quantity) {
       return res.status(400).json({ message: `饲料 ${feed.name} 库存不足` });
     }
   }
